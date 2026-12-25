@@ -47,9 +47,8 @@ My wife and I wanted to do something extraordinary for our 30th birthday: fulfil
 
 #### Agentic software development
 
-- **Tools:** Claude Code, Cursor (including cloud agents), Tessl, Beads
+- **Tools:** Claude Code, Cursor (including cloud agents), Beads
 - **Workflows:** Spec-driven development (GSD), parallel agents in Git worktrees, plan mode, model choice by task difficulty
-- **Agent evaluation:** Eval scenarios with weighted rubrics, blocking failures and adversarial cases
 - **Agent quality gates:** Skills and hooks, pre-commit and CI parity, BDD with bun:test, Storybook, screenshot-based visual checks
 
 ### Soft skills and leadership

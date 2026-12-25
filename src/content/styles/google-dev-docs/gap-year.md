@@ -47,9 +47,8 @@ To celebrate their 30th birthday, William and his wife decided to do something e
 
 #### Developing software with agents
 
-- **Tools:** Claude Code, Cursor (including cloud agents), Tessl, Beads
+- **Tools:** Claude Code, Cursor (including cloud agents), Beads
 - **Workflows:** Spec-driven development (GSD), parallel agents in Git worktrees, plan mode, model choice by task difficulty
-- **Agent Evaluation:** Eval scenarios with weighted rubrics, blocking failures and adversarial cases
 - **Agent Quality Gates:** Skills and hooks, pre-commit and CI parity, BDD with bun:test, Storybook, screenshot-based visual checks
 
 ### Finding Soft Skills and Leadership

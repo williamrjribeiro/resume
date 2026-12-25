@@ -61,8 +61,6 @@ describe("the writing styles", () => {
     "Tailwind",
     "Talkdesk",
     "Terraform",
-    "Tessl",
-    "Verdant",
     "Vite",
     "Vitest",
     "Webpack",

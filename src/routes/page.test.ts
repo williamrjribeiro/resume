@@ -37,7 +37,7 @@ describe("the page", () => {
       const resume = items[1];
       const count = (property: string) => (resume?.properties[property] ?? []).length;
       expect(count("experience")).toBe(7);
-      expect(count("apps")).toBe(3);
+      expect(count("apps")).toBe(2);
       expect(count("education")).toBe(2);
       expect(count("volunteering")).toBe(1);
     });
@@ -88,7 +88,7 @@ describe("the page", () => {
     it("opens every link to another site in a new tab without handing over the opener", () => {
       const external = [...body.matchAll(/<a [^>]*href="https?:[^>]*>/g)].map((match) => match[0]);
       const entryLinks = external.filter((tag) => tag.includes('target="_blank"'));
-      expect(entryLinks.length).toBeGreaterThan(10);
+      expect(entryLinks.length).toBeGreaterThanOrEqual(10);
       for (const tag of entryLinks) {
         expect(tag).toContain('rel="noopener noreferrer"');
       }

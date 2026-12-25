@@ -47,9 +47,8 @@ My wife and I spent 13 months traveling the world, from February 2015 to March 2
 
 #### Agentic Software Development
 
-- **Tools:** Claude Code, Cursor (including cloud agents), Tessl, Beads
+- **Tools:** Claude Code, Cursor (including cloud agents), Beads
 - **Workflows:** Spec-driven development (GSD), parallel agents in Git worktrees, plan mode, model choice by task difficulty
-- **Agent Evaluation:** Eval scenarios with weighted rubrics, blocking failures and adversarial cases
 - **Agent Quality Gates:** Skills and hooks, pre-commit and CI parity, BDD with bun:test, Storybook, screenshot-based visual checks
 
 ### Soft Skills and Leadership

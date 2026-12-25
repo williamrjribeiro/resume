@@ -137,7 +137,7 @@ Part of an **Agile** team.`;
 
     it("all parse, with the front matter they need", () => {
       const counts = Object.values(resume?.entries ?? {}).map((entries) => entries.length);
-      expect(counts).toEqual([7, 3, 2, 1]);
+      expect(counts).toEqual([7, 2, 2, 1]);
     });
 
     it("end after they start", () => {
